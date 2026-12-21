@@ -19,8 +19,9 @@ I am working out how engineering teams adopt AI tools without losing review, own
 
 #### Open source
 
-- **[Microsoft TokenEconomizer](https://github.com/microsoft/TokenEconomizer/pulls?q=is%3Apr+author%3Akvishalv+is%3Amerged)**: 5 merged fixes in cost accounting and model pricing for coding agents.
-- **[Google elephant-goldfish-model](https://github.com/google/elephant-goldfish-model/pulls?q=is%3Apr+author%3Akvishalv+is%3Amerged)**: a merged packaging fix, plus design reviews for the review-loop ledger.
+- **[Microsoft TokenEconomizer](https://github.com/microsoft/TokenEconomizer/pulls?q=is%3Apr+author%3Akvishalv+is%3Amerged)**: 7 merged pull requests, mostly in cost accounting and model pricing for coding agents.
+- **[Google elephant-goldfish-model](https://github.com/google/elephant-goldfish-model/pulls?q=is%3Apr+author%3Akvishalv+is%3Amerged)**: 2 merged fixes in manifest validation, plus design reviews for the review-loop ledger.
+- **[OpenEvolve](https://github.com/algorithmicsuperintelligence/openevolve/pulls?q=is%3Apr+author%3Akvishalv+is%3Amerged)**: 2 merged pull requests that count token usage in full and report it by source.
 
 #### Elsewhere
 
